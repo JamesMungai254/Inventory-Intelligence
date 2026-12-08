@@ -1,7 +1,0 @@
-Product ID,Product Name,Category,Warehouse,Location,Quantity,Price,Supplier,Status,Last Restocked
-P001,Rice 2kg,Groceries,Main Warehouse,Nairobi,8,250,Supplier A,Active,2026-11-20
-P002,Cooking Oil 1L,Groceries,Main Warehouse,Nairobi,45,320,Supplier B,Active,2026-12-01
-P003,Laundry Soap,Household,West Warehouse,Kiambu,0,180,Supplier A,Active,2026-10-15
-P004,Milk 500ml,Dairy,Main Warehouse,Nairobi,120,65,Supplier C,Active,2026-12-05
-P005,Tea Leaves 250g,Beverages,West Warehouse,Kiambu,5,210,Supplier B,Active,2026-09-30
-P006,Toothpaste,Personal Care,East Warehouse,Nairobi,32,150,Supplier D,Active,2026-11-25
