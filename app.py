@@ -115,7 +115,7 @@ if uploaded is None:
     st.download_button(
         "Download CSV template",
         template.to_csv(index=False).encode("utf-8"),
-        file_name="inventory_template.csv",
+        file_name="cleaned_warehouse_messy_data.csv.csv",
         mime="text/csv",
     )
     st.markdown("""
